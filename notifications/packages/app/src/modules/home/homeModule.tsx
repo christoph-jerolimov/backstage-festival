@@ -10,12 +10,10 @@ software, services, and documentation.
 
 ### Quick Start
 
-- **Explore the catalog** — Browse all your organization's software in
-  the [Software Catalog](/catalog)
-- **Create something new** — Use a [Software Template](/create) to
-  scaffold a new project in minutes
-- **Read the docs** — Find technical documentation for any service
-  right from its catalog page
+- **Check notifications** — Open [Notifications](/notifications) to see
+  alerts and updates from your Backstage plugins
+- **Read the docs** — Explore [Backstage Documentation](https://backstage.io/docs)
+  for guides on plugins and customization
 
 ### Helpful Links
 
