@@ -126,8 +126,6 @@ backend:
     pluginSources:
       - auth
       - catalog
-      - scaffolder
-  # workingDirectory: /tmp # Use this to configure a working directory for the scaffolder, defaults to the OS temp-dir
 
 integrations:
   github:
@@ -176,9 +174,6 @@ auth:
     # allowedRedirectUriPatterns:
     #   - 'http://localhost:*'
     #   - 'https://*.example.com/*'
-
-scaffolder:
-  # see https://backstage.io/docs/features/software-templates/configuration for software template options
 
 catalog:
   import:
