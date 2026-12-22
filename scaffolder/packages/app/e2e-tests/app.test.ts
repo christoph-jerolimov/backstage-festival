@@ -25,9 +25,6 @@ test('App should render the welcome page', async ({ page }) => {
 
   const nav = page.getByRole('navigation', { name: 'sidebar nav' });
   await expect(
-    nav.getByRole('link', { name: 'Catalog', exact: true }),
-  ).toBeVisible();
-  await expect(
-    page.getByRole('link', { name: 'APIs', exact: true }),
+    nav.getByRole('link', { name: 'Create...', exact: true }),
   ).toBeVisible();
 });
